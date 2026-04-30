@@ -3,3 +3,8 @@
 body{
     background: white;
 }
+
+.rotar {
+    transform: rotate(180deg);
+    display: block;
+}
